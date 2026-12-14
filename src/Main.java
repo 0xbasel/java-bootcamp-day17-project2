@@ -28,10 +28,9 @@ public class Main {
             System.out.println(e.getMessage());
         }
 
-        System.out.println("===");
-        subscriberPassenger.displayDetails();
-
-        System.out.println("===");
-        nonSubscriberPassenger.displayDetails();
+        for (Passenger passenger : passengers) {
+            System.out.println("===");
+            passenger.displayDetails();
+        }
     }
 }
